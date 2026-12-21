@@ -27,15 +27,15 @@ This file contains two loops, one for the main analyses, and one for the additio
 
 * *Outputs*: Generates model performance statistics, including Rdata files and a csv file called "performance_combined_update" to be used for downstream visualizations and analyses.
 
-#### 4. permutation_main_analyses.R
-This file contains code for conducting the permutation analysis for statistical significance. This code repeats the predictive modeling approach, this time shuffling the behavioral data across 1,000 iterations to generate a null distribution.
+#### 4. null_perm_HPC_all.R
+This file contains code for conducting the permutation analysis for statistical significance, to be run on a high-performance computing system. This code repeats the predictive modeling approach, this time shuffling the behavioral data across 1,000 iterations to generate a null distribution of 100 cross-validated models.
 
-* *Inputs*: GFC edges per Study member (matrix), reliability (ICC) values per edge (vector), framewise displacement values per Study member (dataframe), behavioral dataframe with SES and other sociodemographic data (dataframe), 90/10 train/test splits generated during tuning, and lambda values selected during tuning.
+* *Inputs*: GFC edges per Study member (matrix), reliability (ICC) values per edge (vector), framewise displacement values per Study member (dataframe), behavioral dataframe with SES and other sociodemographic data (dataframe), 90/10 train/test splits generated during tuning.
 
-* *Outputs*: For each variable, outputs are created for a) base models and b) models with covariates added. Outputs are a vector of 1,000 null prediction accuracy values generated at each iteration of the permutation. Each variable's output thus contains two null vectors saved as Rdata files.
+* *Outputs*: For each variable, outputs are created for a) base models and b) models with covariates added. Outputs are a vector of 1,000 null mean prediction accuracy values (across 100 cross-validation iterations) generated at each permutation.
 
-#### 5. permutation_additional_analyses.R
-This file contains code for conducting the permutation analysis for statistical significance of the models predicting adult SES covarying for childhood SES. This code repeats the predictive modeling approach, this time shuffling the behavioral data across 1,000 iterations to generate a null distribution. Otherwise identical to permutation_main_analyses.R.
+#### 5. null_perm_covar_child.R
+This file contains code for conducting the permutation analysis for statistical significance of the models predicting adult SES covarying for childhood SES, to be run on a high-performance computing system. This code repeats the predictive modeling approach, this time shuffling the behavioral data across 1,000 iterations to generate a null distribution of 100 cross-validated models. Otherwise identical to  null_perm_HPC_all.R.
 
 #### 6. examining_permutation.R
 This file contains code to examine the results of the permutation for each variable and compare observed prediction accuracy values to the null distribution of prediction accuracy values.
