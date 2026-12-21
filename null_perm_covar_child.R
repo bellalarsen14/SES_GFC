@@ -1,10 +1,10 @@
-# Permutation null on Rivanna for the two adulthood models adjusted for childhood SES:
+# Permutation null on HPC for the two adulthood models adjusted for childhood SES:
 #   adult_neigh_covar_child : adulthood neighborhood SES, covariate = childhood neighborhood SES
 #   adult_ses_covar_child   : adulthood individual SES,   covariate = childhood individual SES
 #
 # HPC version of null_perm_covar_child_mean100_laptop.R: same data, seeds and computation,
-# so permutation p gives the same value on the laptop and on Rivanna.
-# Same design as null_perm_rivanna_all.R, covariate model only:
+# so permutation p gives the same value on the laptop and on HPC
+# Same design as null_perm_HPC_all.R, covariate model only:
 #   - SES is shuffled ONCE per permutation, seeded by the permutation number
 #   - the same 100 90/10 splits as the main analysis are run on the shuffled data,
 #     with lambda tuned by 10-fold CV within each training set
