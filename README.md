@@ -37,12 +37,12 @@ This file contains code for conducting the permutation analysis for statistical 
 #### 5. null_perm_covar_child.R
 This file contains code for conducting the permutation analysis for statistical significance of the models predicting adult SES covarying for childhood SES, to be run on a high-performance computing system. This code repeats the predictive modeling approach, this time shuffling the behavioral data across 1,000 iterations to generate a null distribution of 100 cross-validated models. Otherwise identical to  null_perm_HPC_all.R.
 
-#### 6. examining_permutation.R
+#### 6. examining_HPC_permutation.R
 This file contains code to examine the results of the permutation for each variable and compare observed prediction accuracy values to the null distribution of prediction accuracy values.
 
 * *Inputs*: Vectors of the null prediction accuracies generated in the permutation code files, and observed prediction accuracy values generated from code file "inspecting_performance.R".
   
-* *Outputs*: csv file containing the full set of results: prediction accuracy values, and their associated p-values and percentiles against the null distribution.
+* *Outputs*: csv file containing the full set of results: prediction accuracy values, and their associated p-values.
 
 #### 7. manuscript_visualizations.R
 This file contains code to generate summary statistics and visualizations for the manuscript.
