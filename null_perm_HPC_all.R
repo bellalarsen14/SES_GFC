@@ -1,4 +1,4 @@
-# Permutation null on Rivanna: all six models, without and with the SES covariate.
+# Permutation null on HPC: all six models, without and with the SES covariate.
 #   - SES is shuffled ONCE per permutation, seeded by the permutation number;
 #     the same shuffle is used for all 100 splits and both models
 #   - the same 100 90/10 splits as the main analysis are run on the shuffled data,
